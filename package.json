@@ -1,0 +1,43 @@
+{
+  "name": "@career-now/mcp",
+  "version": "0.0.1",
+  "description": "Search 376k fresh tech jobs from your AI agent via MCP. Works with Claude Desktop, Claude Code, and Codex CLI.",
+  "type": "module",
+  "bin": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Career-Now/mcp.git"
+  },
+  "homepage": "https://career.now/byoa",
+  "bugs": "https://github.com/Career-Now/mcp/issues",
+  "keywords": [
+    "mcp",
+    "claude",
+    "codex",
+    "jobs",
+    "career",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "private": true
+}
